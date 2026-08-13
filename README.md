@@ -1,7 +1,7 @@
 #!/bin/bash
 
 mkdir -p devopshub/{\
-Linux,\
+Linux\
 App-Server-Web-Server,\
 Bash-Scripting,\
 Git-GitHub,\
