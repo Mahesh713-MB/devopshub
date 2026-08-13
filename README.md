@@ -4,7 +4,7 @@ mkdir -p devopshub/{\
 Linux\
 App-Server-Web-Server,\
 Bash-Scripting,\
-Git-GitHub,\
+Git-GitHub\
 AWS/{Cloud-Introduction,Amazon-EC2,VPC,VPC-Peering,IAM,S3,Route53-CDN,CloudWatch-CloudTrail,Auto-Scaling-Groups,Load-Balancers,RDS,Lambda,API-Gateway,KMS,SQS,Amazon-MQ,Secrets-Manager,WAF,Systems-Manager/Parameter-Store,AWS-Architecture},\
 Jenkins,\
 Docker,\
